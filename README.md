@@ -154,7 +154,7 @@ footer a{color:inherit;text-decoration:underline}
 <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
 <a class="pill" id="tg" href="https://t.me/santehnica27" target="_blank" rel="noopener">Написати в Telegram</a>
 <a class="pill sec" href="tel:+380953606920">+38 095 360 69 20</a>
-<a class="pill sec" href="tel:0800334303">0 800 334 303</a>
+<a class="pill sec" href="tel:+380689855211">+38 068 985 52 11</a>
 </div></div>
 </div></section>
 
